@@ -1,10 +1,12 @@
 ```` md
 ---
 layout: post
-title:  "Creating an MVC app with Node.js, Express.js, and Mongodb"
+title:  "_____________"
 author: MJ Rossetti
 published: false
 img: _________
+repo_url: _________
+project_url: _______
 categories:
  - ________
 technologies:
